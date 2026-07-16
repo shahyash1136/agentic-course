@@ -1,0 +1,26 @@
+{
+  "name": "openai-agent-sdk-series",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shahyash1136/agentic-course.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/shahyash1136/agentic-course/issues"
+  },
+  "homepage": "https://github.com/shahyash1136/agentic-course#readme",
+  "description": "",
+  "dependencies": {
+    "@openai/agents": "^0.13.4",
+    "axios": "^1.18.1",
+    "dotenv": "^17.4.2",
+    "zod": "^4.4.3"
+  }
+}
